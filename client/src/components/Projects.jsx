@@ -44,14 +44,25 @@ export default function Projects() {
                     <span key={s} className="badge">{s}</span>
                   ))}
                 </div>
-                {/* <div className="project-actions">
-                  <LinkButton href={p.demo} className="btn btn-primary btn-sm" icon={<FiExternalLink />}>
-                    Live Demo
-                  </LinkButton>
-                  <LinkButton href={p.github} className="btn btn-outline btn-sm" icon={<FiGithub />}>
-                    GitHub
-                  </LinkButton>
-                </div> */}
+                {p.demoLogin && (
+                  <p className="project-creds">
+                    <strong>Demo login:</strong> <code>{p.demoLogin.email}</code> / <code>{p.demoLogin.password}</code>
+                  </p>
+                )}
+                {(p.demo || p.github) && (
+                  <div className="project-actions">
+                    {p.demo && (
+                      <LinkButton href={p.demo} className="btn btn-primary btn-sm" icon={<FiExternalLink />}>
+                        Live Demo
+                      </LinkButton>
+                    )}
+                    {p.github && (
+                      <LinkButton href={p.github} className="btn btn-outline btn-sm" icon={<FiGithub />}>
+                        GitHub
+                      </LinkButton>
+                    )}
+                  </div>
+                )}
               </div>
             </motion.article>
           ))}

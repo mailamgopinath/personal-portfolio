@@ -194,6 +194,8 @@ button { font: inherit; cursor: pointer; }
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
 .badge { padding: 4px 12px; font-size: .78rem; font-weight: 600; border-radius: 999px; color: #c4b5fd; background: rgba(139, 92, 246, .14); border: 1px solid rgba(139, 92, 246, .35); }
 .project-actions { display: flex; gap: 12px; margin-top: auto; }
+.project-creds { font-size: 0.85rem; margin: 14px 0 0; padding: 10px 12px; border-radius: 10px; border: 1px dashed rgba(255,255,255,0.25); }
+.project-creds code { user-select: all; }
 
 /* ---------- education / achievements ---------- */
 .edu-grid, .ach-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; max-width: 980px; margin: 0 auto; }
